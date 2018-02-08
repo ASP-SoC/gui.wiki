@@ -14,3 +14,7 @@ Run:
 
     $ cd gui
     $ python3 server.py
+
+Get newest version:
+
+    $ git pull
